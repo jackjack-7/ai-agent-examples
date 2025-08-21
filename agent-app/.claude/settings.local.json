@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(pip index:*)",
+      "WebFetch(domain:docs.agno.com)",
+      "Bash(docker restart:*)",
+      "Bash(docker exec:*)",
+      "Bash(python:*)"
+    ],
+    "deny": []
+  }
+}
